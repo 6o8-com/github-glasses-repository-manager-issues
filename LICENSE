@@ -5,7 +5,7 @@ License text copyright © 2024 MariaDB plc, All Rights Reserved. “Business Sou
 Parameters
 
 Licensor:             Mario Ricalde (licensed by 6o8)
-Licensed Work:        GitHub Repository Manager Suite
+Licensed Work:        Workspace Control
 Additional Use Grant: You may make production use of the Licensed Work for your
                       own internal business operations, provided your use does
                       not include offering the Licensed Work to third parties on
@@ -16,7 +16,7 @@ Additional Use Grant: You may make production use of the Licensed Work for your
                       • A “competitive offering” is a product or service offered
                         to third parties for a fee (including paid support) that
                         substantially replicates or replaces the capabilities of
-                        the GitHub Repository Manager Suite as distributed under
+                        the Workspace Control as distributed under
                         commercial terms by Mario Ricalde (licensed by 6o8).
 
                       • “Product” means software provided to end users to manage
@@ -34,7 +34,7 @@ Additional Use Grant: You may make production use of the Licensed Work for your
                       offering and is expressly permitted by this Additional Use
                       Grant.
 Change Date:          None.
-Change License:       MIT License (see LICENSE.MIT)
+Change License:       None.
 
 Notice
 
@@ -70,3 +70,8 @@ The Business Source License (this document, or the “License”) is not an Open
 For more information on the use of the Business Source License for MariaDB products, please visit the MariaDB Business Source License FAQ (https://mariadb.com/bsl-faq-mariadb/). For more information on the use of the Business Source License generally, please visit the Adopting and Developing Business Source License FAQ (https://mariadb.com/bsl-faq-adopting/).
 
 Projects using BSL: https://mariadb.com/projects-using-bsl-11/
+
+# Legacy License Notice
+
+Portions of this project created prior to October 11, 2025 remain available
+under the original MIT license. See `LICENSE.MIT` for details on that grant.

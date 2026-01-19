@@ -1,3 +1,5 @@
-# GitHub Repository Manager Suite Issues
+# Workspace Control Issues
 
-This repository is dedicated to managing issues related to the GitHub Repository Manager Suite.
+This repository exists to manage Issues for Workspace Control the VS Code Extension.
+
+It also acts as an assets directory for the marketplace materials.

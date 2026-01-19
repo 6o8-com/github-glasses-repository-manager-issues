@@ -1,6 +1,6 @@
 {
-  "workbench.preferredLightColorTheme": "🔆 Kuroir Light 15 - Sky",
-  "workbench.preferredDarkColorTheme": "🌙 Kuroir Dark 15 - Sky",
-  "workbench.colorTheme": "🔆 Kuroir Light 15 - Sky",
-  "kuroirProjectColorizer.variantId": "teal"
+  "workbench.preferredLightColorTheme": "🔆 Colorized Light 08 - Emerald",
+  "workbench.preferredDarkColorTheme": "🌙 Colorized Dark 08 - Emerald",
+  "workbench.colorTheme": "🌙 Colorized Dark 08 - Emerald",
+  "colorizedManager.variantId": "emerald"
 }
